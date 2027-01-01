@@ -2,7 +2,7 @@
 
 # Hi there, I'm Jonna Bala Mahendra Varma 👋
 
-**Data Science & AI Engineer | Backend & Full-Stack ML Developer**
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=8E75FF&center=true&vCenter=true&width=600&lines=Data+Science+%26+AI+Engineer;Backend+%26+Full-Stack+ML+Developer;Building+RAG+%26+Real-Time+AI+Apps" alt="Typing SVG" />
 
 <p>
   <img src="https://img.shields.io/badge/Focus-Data__Science__%26__AI-8E75FF?style=for-the-badge" alt="Focus Area" />
@@ -29,7 +29,7 @@ I am a **B.Tech Computer Science & Engineering (Data Science)** graduate special
 
 <table width="100%">
   <tr>
-    <td width="200px"><b>Programming & Query Languages</b></td>
+    <td width="220px"><b>Programming & Query Languages</b></td>
     <td>
       <img src="https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python" />
       <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
@@ -82,8 +82,13 @@ I am a **B.Tech Computer Science & Engineering (Data Science)** graduate special
 
 ![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54) ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white) ![SciPy](https://img.shields.io/badge/SciPy-0C55A5?style=flat-square&logo=scipy&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=Streamlit&logoColor=white)
 
+<details>
+<summary><b>Click to expand project details & architecture</b></summary>
+<br/>
+
 - **Impact:** Achieved an **$R^2$ score of 0.98** on the UCI Paddy Dataset using Multiple Linear Regression with the top 10 engineered features.
 - **Architecture:** Modular preprocessing, statistical feature selection, and low-latency Streamlit inference UI.
+</details>
 
 ---
 
@@ -92,8 +97,13 @@ I am a **B.Tech Computer Science & Engineering (Data Science)** graduate special
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=FastAPI&logoColor=white) ![DistilBERT](https://img.shields.io/badge/DistilBERT-FFD21E?style=flat-square&logo=huggingface&logoColor=black) ![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=flat-square&logo=meta&logoColor=white)
 
+<details>
+<summary><b>Click to expand project details & architecture</b></summary>
+<br/>
+
 - **Capabilities:** Handles order tracking, cancellations, returns, and reorders across multi-turn conversations.
 - **Architecture:** FastAPI backend powered by `SentenceTransformers`, `FAISS` vector indexing, and `DistilBERT` for accurate intent routing.
+</details>
 
 ---
 
@@ -102,8 +112,13 @@ I am a **B.Tech Computer Science & Engineering (Data Science)** graduate special
 
 ![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=Streamlit&logoColor=white) ![Gemini AI](https://img.shields.io/badge/Gemini%20AI-8E75FF?style=flat-square&logo=google-gemini&logoColor=white)
 
+<details>
+<summary><b>Click to expand project details & links</b></summary>
+<br/>
+
 - **Core Innovation:** Multi-stage image preprocessing paired with Gemini API layers for contextual media descriptions.
 - **Links:** [🔧 View Repository](https://github.com/bala-8790/app)
+</details>
 
 ---
 
@@ -112,8 +127,13 @@ I am a **B.Tech Computer Science & Engineering (Data Science)** graduate special
 
 ![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 
+<details>
+<summary><b>Click to expand project details & links</b></summary>
+<br/>
+
 - **Core Innovation:** Modular object-oriented validation pipelines using structured arrays to parse batch records with minimal latency.
 - **Links:** [🔧 View Repository](https://github.com/bala-8790/healthsystem)
+</details>
 
 ---
 
@@ -122,15 +142,20 @@ I am a **B.Tech Computer Science & Engineering (Data Science)** graduate special
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) ![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54)
 
+<details>
+<summary><b>Click to expand project details</b></summary>
+<br/>
+
 - **Impact:** Replaced fragmented manual logs with a clean, fast-indexing web portal designed for unit-level accessibility.
+</details>
 
 ---
 
 ### 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=bala-8790&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Bala's GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bala-8790&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" width="48%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=bala-8790&theme=tokyonight" alt="GitHub Stats" width="48%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=bala-8790&theme=tokyonight" alt="Top Languages" width="48%" />
 </p>
 
 <p align="center">
